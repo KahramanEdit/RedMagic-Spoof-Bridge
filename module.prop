@@ -1,0 +1,6 @@
+id=copg_gs_sync
+name=COPG GameSpace Sync
+version=v1
+versionCode=1
+author=Clenix/Kahraman
+description=Reads the GameSpace game list (appadd.db) and syncs every added package into COPG.json PACKAGES_REDMAGIC_12_PRO. Adds only, never removes.
